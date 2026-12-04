@@ -67,7 +67,7 @@ pip install numpy matplotlib
 Run the model:
 
 ```bash
-python peat_fire_carbon_debt.py
+python fire_carbon_debt.py
 ```
 
 ## Outputs
